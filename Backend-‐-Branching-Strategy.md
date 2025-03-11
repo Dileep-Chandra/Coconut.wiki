@@ -1,5 +1,3 @@
-# Coconut Backend - Branching Strategy
-
 This document outlines the branching strategy for the Coconut Backend project built with FastAPI.
 
 ## Branch Structure
