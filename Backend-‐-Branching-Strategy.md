@@ -73,7 +73,7 @@ Then:
 5. Ensure there are no merge conflicts (resolve them locally if needed)
 6. **Check the "Delete branch after merging" option** to automatically clean up the remote branch
 7. Check the "Squash commits" option to combine all commits into a single, clean commit
-8. Post the PR link in the dev-team channel with a reminder message
+8. Post the PR link in the [#dev-team](https://coconut-ipk6693.slack.com/archives/C08GC6KMCGL) channel with a reminder message
 
 Example message for dev-team channel:
 ```
